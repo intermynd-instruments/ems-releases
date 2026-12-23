@@ -1,8 +1,14 @@
 # EMS · Electro Music System
 
-**[Download EMS for Mac](https://github.com/intermynd-instruments/ems-releases/releases/latest/download/EMS.dmg)** · [Release notes](https://github.com/intermynd-instruments/ems-releases/releases/latest) · [All versions](https://github.com/intermynd-instruments/ems-releases/releases)
+**[Download EMS for Mac](https://github.com/intermynd-instruments/ems-releases/releases/latest/download/EMS.dmg)** · [Release notes](https://github.com/intermynd-instruments/ems-releases/releases/latest) · [All versions](https://github.com/intermynd-instruments/ems-releases/releases) · [Intermynd Instruments](https://intermynd-instruments.com/)
 
 A keyboard-driven instrument for writing electro. Combine drum patterns, basslines, chords and FM motifs, record changes step by step, then build an arrangement or export stems and MIDI to your DAW.
+
+## Watch EMS on YouTube
+
+| [Keyboard-driven composition](https://www.youtube.com/watch?v=ZpetN8DMq_Q) | [Live Composition 001](https://www.youtube.com/watch?v=TKniclDi1II) |
+| :---: | :---: |
+| [![Watch the EMS walkthrough](https://i.ytimg.com/vi/ZpetN8DMq_Q/mqdefault.jpg)](https://www.youtube.com/watch?v=ZpetN8DMq_Q) | [![Watch Live Composition 001](https://i.ytimg.com/vi/TKniclDi1II/mqdefault.jpg)](https://www.youtube.com/watch?v=TKniclDi1II) |
 
 ## Install
 
@@ -20,4 +26,4 @@ Press **Space** to play. Use **↑ ↓** to pick a track and **← →** to try 
 
 [Download the SHA-256 checksum](https://github.com/intermynd-instruments/ems-releases/releases/latest/download/EMS.dmg.sha256) · [Browse older builds](https://github.com/intermynd-instruments/ems-releases/releases)
 
-Intermynd Instruments
+[Intermynd Instruments on YouTube](https://www.youtube.com/@intermynd-instruments)
